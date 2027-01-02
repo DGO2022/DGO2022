@@ -24,4 +24,13 @@ Set-ExecutionPolicy RemoteSigned -Scope Process -Force
 .\jugar.ps1
 ```
 
-¿Prefieres solo mirar? La animación y los comandos para Git Bash, Linux y Mac están en [puma-en-tu-cmd](https://github.com/DGO2022/puma-en-tu-cmd).
+**Jugar en Git Bash, Mac o Linux**
+
+```
+curl -o jugar.pl https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/jugar.pl
+perl jugar.pl
+```
+
+¿No sabes cómo abrirla? En Windows, presiona la tecla Windows y escribe `PowerShell`, `CMD` o `Git Bash`. En Mac, presiona Cmd + Espacio y escribe `Terminal`.
+
+¿Prefieres solo mirar? Los comandos de la animación están en [puma-en-tu-cmd](https://github.com/DGO2022/puma-en-tu-cmd).
