@@ -3,26 +3,25 @@
 
 <p align="center">
   <a href="https://github.com/DGO2022/puma-en-tu-cmd">
-    <img src="https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/vista-previa.gif" width="100%" alt="Un puma corre por los Andes al atardecer y caen las letras DEGO" />
+    <img src="https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/vista-juego.gif" width="100%" alt="Minijuego en la terminal: un puma salta rocas en los Andes y junta las letras de DEGO" />
   </a>
 </p>
 
-**Este puma corre dentro de tu terminal.** Maximiza la ventana, pega el comando de la tuya y dale Enter. Para salir, presiona Ctrl + C.
+**🎮 Juega con mi puma dentro de tu terminal.** Maximiza la ventana, pega esto y dale Enter. Se salta con Espacio.
 
-**CMD** (Símbolo del sistema)
-
-```
-powershell -c "$p = (irm https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/animacion.txt) -split '\n'; while ($p) { $p | foreach { [Console]::Write($_); Start-Sleep -m 50 } }"
-```
-
-**PowerShell**
+**Jugar en CMD**
 
 ```
-$p = (irm https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/animacion.txt) -split '\n'; while ($p) { $p | foreach { [Console]::Write($_); Start-Sleep -m 50 } }
+curl.exe -o jugar.ps1 https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/jugar.ps1
+powershell -ExecutionPolicy RemoteSigned -File jugar.ps1
 ```
 
-**Git Bash, Linux, WSL o Mac**
+**Jugar en PowerShell**
 
 ```
-p=$(curl -s --compressed https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/animacion.txt); while [ "$p" ]; do while IFS= read -r f; do printf %s "$f"; sleep .05; done <<< "$p"; done
+curl.exe -o jugar.ps1 https://raw.githubusercontent.com/DGO2022/puma-en-tu-cmd/main/jugar.ps1
+Set-ExecutionPolicy RemoteSigned -Scope Process -Force
+.\jugar.ps1
 ```
+
+¿Prefieres solo mirar? La animación y los comandos para Git Bash, Linux y Mac están en [puma-en-tu-cmd](https://github.com/DGO2022/puma-en-tu-cmd).
